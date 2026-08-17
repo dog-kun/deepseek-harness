@@ -1,0 +1,95 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 10px;
+  border: 1px solid var(--dsh-border, #e0e0e0);
+  border-radius: 6px;
+  background: var(--dsh-surface, #fafafa);
+  font-size: 12px;
+  line-height: 1.4;
+  min-width: 180px;
+  max-width: 280px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.removeBtn {
+  flex-shrink: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 14px;
+  color: var(--dsh-text-muted, #888);
+  line-height: 1;
+}
+
+.removeBtn:hover {
+  color: var(--dsh-danger, #d32f2f);
+}
+
+.meta {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.metaRow {
+  display: flex;
+  gap: 6px;
+}
+
+.metaRow dt {
+  color: var(--dsh-text-muted, #888);
+  min-width: 40px;
+}
+
+.metaRow dd {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  align-self: flex-start;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge_inline {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.badge_summary {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.badge_reference {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
